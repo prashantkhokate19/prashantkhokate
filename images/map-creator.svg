@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="960" viewBox="0 0 1200 960" fill="none">
+  <rect width="1200" height="960" fill="#F0EEE8"/>
+  <path d="M0 0h1200v194H0zM0 746h1200v214H0z" fill="#E5E1D8"/>
+  <path d="M69 0h176v960H69zM420 0h106v960H420zM856 0h145v960H856zM0 284h1200v94H0zM0 564h1200v116H0z" fill="#FBFAF7"/>
+  <path d="M0 112h1200M0 471h1200M0 827h1200" stroke="#E3DFD7" stroke-width="9"/>
+  <path d="M260 0v960M592 0v960M793 0v960M1082 0v960M0 228h1200M0 421h1200M0 727h1200" stroke="#E3DFD7" stroke-width="7"/>
+  <path d="M655 50h110v158H655zM280 399h120v155H280zM1020 396h150v160h-150zM270 698h132v224H270z" fill="#D9E7D7"/>
+  <path d="M655 50h110v158H655zM280 399h120v155H280zM1020 396h150v160h-150zM270 698h132v224H270z" stroke="#C9D9C6" stroke-width="3"/>
+  <path d="M161 842c130-44 157-165 255-151 99 14 150 62 234 0 84-61 110-142 199-130 89 12 111 76 202 50 42-12 71-32 96-59" stroke="#E7A47D" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 20"/>
+  <path d="M759 561c0-57 46-103 103-103s103 46 103 103c0 78-103 177-103 177S759 639 759 561Z" fill="#D97756"/>
+  <circle cx="862" cy="559" r="36" fill="#FFF9F2"/>
+  <circle cx="862" cy="559" r="13" fill="#D97756"/>
+  <circle cx="166" cy="471" r="8" fill="#86A681"/>
+  <circle cx="649" cy="284" r="8" fill="#86A681"/>
+  <circle cx="1096" cy="727" r="8" fill="#86A681"/>
+  <g fill="#8B8981" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">
+    <text x="286" y="338">OLD TOWN</text>
+    <text x="650" y="776">RIVER WALK</text>
+    <text x="1008" y="344">NORTH PARK</text>
+    <text x="113" y="251" transform="rotate(-90 113 251)">CENTRAL AVENUE</text>
+  </g>
+  <g fill="#F7F5F0" stroke="#DFDAD0" stroke-width="2">
+    <rect x="287" y="88" width="91" height="44" rx="8"/>
+    <rect x="625" y="611" width="94" height="44" rx="8"/>
+    <rect x="1032" y="600" width="95" height="44" rx="8"/>
+  </g>
+  <g fill="#77746C" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">
+    <text x="305" y="115">PLAZA</text>
+    <text x="645" y="638">MARKET</text>
+    <text x="1050" y="627">STATION</text>
+  </g>
+</svg>

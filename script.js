@@ -53,6 +53,15 @@ const projects = [
     technologies: ["Add stack", "Add tools"],
     features: ["Describe the most useful feature.", "Share a technical detail you are proud of.", "Explain the outcome or what you learned."],
     github: "https://github.com/yourusername/project-six", demo: "https://example.com"
+  },
+  {
+    name: "Map Creator", type: "Interactive mapping",
+    description: "A starter space for a map-making project. Describe what people can map, explore, or discover with your app.",
+    image: "images/map-creator.svg",
+    alt: "Illustrated map preview with streets, green spaces, and a location pin",
+    technologies: ["Add map library", "Add stack"],
+    features: ["Describe how people create or explore map locations.", "Add a mapping feature you implemented.", "Share the result or what you learned."],
+    github: "https://github.com/yourusername/map-creator", demo: "https://example.com"
   }
 ];
 
@@ -158,7 +167,7 @@ function downloadResume() {
   const content = [
     "YOUR NAME",
     "Software Engineer",
-    "Email: hello@yourname.dev | GitHub: github.com/yourusername | LinkedIn: linkedin.com/in/yourusername",
+    "Email: prajwaltulasikatti@gmail.com | GitHub: github.com/yourusername | LinkedIn: linkedin.com/in/yourusername",
     "",
     "PROFILE",
     "Replace this summary with a short introduction to your experience and career goals.",
@@ -209,6 +218,7 @@ function renderSkills() {
 grid.replaceChildren(...projects.map(makeProjectCard));
 renderSkills();
 document.querySelector('[data-stat="projects"]').textContent = String(projects.length).padStart(2, "0");
+document.querySelector("[data-project-range]").textContent = `01 — ${String(projects.length).padStart(2, "0")}`;
 document.querySelector("#current-year").textContent = String(new Date().getFullYear());
 document.querySelectorAll("[data-download-resume]").forEach((button) => button.addEventListener("click", downloadResume));
 
@@ -243,7 +253,7 @@ document.querySelector("#contact-form").addEventListener("submit", (event) => {
   const data = new FormData(form);
   const subject = encodeURIComponent(`Portfolio inquiry from ${data.get("name")}`);
   const body = encodeURIComponent(`${data.get("message")}\n\nFrom: ${data.get("name")} (${data.get("email")})`);
-  window.location.href = `mailto:hello@yourname.dev?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:prajwaltulasikatti@gmail.com?subject=${subject}&body=${body}`;
 });
 
 const sections = document.querySelectorAll("main section[id]");
