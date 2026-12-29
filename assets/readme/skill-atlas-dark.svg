@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" fill="none">
+  <rect x="1" y="1" width="1198" height="598" rx="22" fill="#20201E" stroke="#45433D" stroke-width="2"/>
+  <text x="54" y="78" fill="#FBFAF8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">A skills map, not a badge wall</text>
+  <text x="56" y="118" fill="#B9B5AD" font-family="Arial, Helvetica, sans-serif" font-size="28">The portfolio names categories; specific skills are not listed.</text>
+  <path d="M65 160h1070M65 300h1070M65 450h1070" stroke="#45433D" stroke-width="2"/>
+  <path d="M600 160v410" stroke="#45433D" stroke-width="2"/>
+  <circle cx="80" cy="232" r="7" fill="#F09974"/>
+  <text x="112" y="247" fill="#FBFAF8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">Programming</text>
+  <circle cx="630" cy="232" r="7" fill="#A8B79F"/>
+  <text x="662" y="247" fill="#FBFAF8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">Frontend</text>
+  <circle cx="80" cy="382" r="7" fill="#D9BD7C"/>
+  <text x="112" y="397" fill="#FBFAF8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">Backend</text>
+  <circle cx="630" cy="382" r="7" fill="#8EADBE"/>
+  <text x="662" y="397" fill="#FBFAF8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">Database</text>
+  <circle cx="80" cy="532" r="7" fill="#C9947F"/>
+  <text x="112" y="547" fill="#FBFAF8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">Tools</text>
+  <circle cx="630" cy="532" r="7" fill="#B29BC5"/>
+  <text x="662" y="547" fill="#FBFAF8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">Core Concepts</text>
+</svg>

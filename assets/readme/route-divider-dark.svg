@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" fill="none">
+  <style>
+    .route { stroke-dasharray: 5 12; animation: travel 42s linear infinite; }
+    @keyframes travel { to { stroke-dashoffset: -340; } }
+    @media (prefers-reduced-motion: reduce) { .route { animation: none; } }
+  </style>
+  <path d="M38 48h1124" stroke="#45433D" stroke-width="2"/>
+  <path class="route" d="M38 48h1124" stroke="#F09974" stroke-width="3"/>
+  <circle cx="66" cy="48" r="6" fill="#A8B79F"/>
+  <circle cx="1134" cy="48" r="6" fill="#A8B79F"/>
+  <path d="M580 45c0-11 9-20 20-20s20 9 20 20c0 15-20 32-20 32s-20-17-20-32Z" fill="#F09974"/>
+  <circle cx="600" cy="45" r="6" fill="#20201E"/>
+</svg>

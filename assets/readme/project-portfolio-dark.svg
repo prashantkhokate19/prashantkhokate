@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" fill="none">
+  <rect x="1" y="1" width="1198" height="518" rx="22" fill="#20201E" stroke="#45433D" stroke-width="2"/>
+  <path d="M2 22c0-11 9-20 20-20h402v516H22c-11 0-20-9-20-20V22Z" fill="#292824"/>
+  <path d="M82 34v452M162 34v452M242 34v452M322 34v452M402 34v452M36 114h430M36 194h430M36 274h430M36 354h430M36 434h430" stroke="#403E38" stroke-width="2"/>
+  <path d="M45 51h42v40H45zM205 132h42v40h-42zM365 292h42v40h-42zM125 372h42v40h-42z" fill="#384337"/>
+  <path d="M42 468c70-4 94-85 151-85s56-112 119-112 57-91 132-91" stroke="#F09974" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 13"/>
+  <circle cx="42" cy="468" r="7" fill="#F09974"/>
+  <g>
+    <path d="M301 182c0-22 18-40 40-40s40 18 40 40c0 31-40 67-40 67s-40-36-40-67Z" fill="#F09974"/>
+    <circle cx="341" cy="181" r="13" fill="#20201E"/>
+  </g>
+  <rect x="54" y="66" width="309" height="193" rx="12" fill="#242320" stroke="#4A4740" stroke-width="2"/>
+  <circle cx="102" cy="119" r="22" fill="#5B453B"/>
+  <path d="M140 112h177M140 128h130" stroke="#555149" stroke-width="8" stroke-linecap="round"/>
+  <path d="M78 168h250v70H78z" fill="#302F2B"/>
+  <path d="M89 224c48-3 50-37 96-37s45 30 88-2 42-11 55-16" stroke="#F09974" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="89" cy="224" r="5" fill="#F09974"/>
+  <text x="516" y="94" fill="#F09974" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3">FEATURED BUILD / 01</text>
+  <text x="512" y="177" fill="#FBFAF8" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Personal portfolio</text>
+  <text x="516" y="236" fill="#C7C2B9" font-family="Arial, Helvetica, sans-serif" font-size="32">A responsive engineer portfolio with</text>
+  <text x="516" y="278" fill="#C7C2B9" font-family="Arial, Helvetica, sans-serif" font-size="32">profile, work, skills and contact sections.</text>
+  <path d="M516 328h590" stroke="#45433D" stroke-width="2"/>
+  <text x="516" y="376" fill="#B9B5AD" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="2">BUILT WITH</text>
+  <text x="516" y="425" fill="#FBFAF8" font-family="Arial, Helvetica, sans-serif" font-size="30">HTML  /  CSS  /  Vanilla JavaScript</text>
+  <text x="516" y="478" fill="#A39E95" font-family="Arial, Helvetica, sans-serif" font-size="20">Source code in this repository</text>
+</svg>

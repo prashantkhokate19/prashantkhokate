@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
+  <rect x="1" y="1" width="1198" height="178" rx="22" fill="#F3F1ED" stroke="#EAE8E3" stroke-width="2"/>
+  <path d="M48 90h146" stroke="#E9754C" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="58" cy="90" r="7" fill="#93A58D"/>
+  <path d="M183 87c0-11 9-20 20-20s20 9 20 20c0 15-20 32-20 32s-20-17-20-32Z" fill="#E9754C"/>
+  <circle cx="203" cy="87" r="6" fill="#F3F1ED"/>
+  <text x="260" y="76" fill="#20201E" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">Thanks for stopping by.</text>
+  <text x="262" y="119" fill="#777671" font-family="Arial, Helvetica, sans-serif" font-size="23">Prajwal  /  Software Engineer</text>
+  <path d="M890 57h250M890 90h190M890 123h220" stroke="#DEDAD2" stroke-width="2"/>
+  <circle cx="1160" cy="57" r="5" fill="#E9754C"/>
+  <circle cx="1109" cy="90" r="5" fill="#93A58D"/>
+  <circle cx="1129" cy="123" r="5" fill="#D2AB5C"/>
+</svg>
